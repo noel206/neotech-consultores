@@ -19,8 +19,6 @@ Utiliza ordenadores, una red con acceso a Internet, un NAS para compartir archiv
 - **Comercial:** consultar información de clientes y tramitar pedidos.
 - **Logística:** organizar información sobre productos y distribución.
 
-Estos son ejemplos de tareas que pueden apoyarse en la informática; el enunciado no especifica qué programas utiliza cada departamento.
-
 **5. ¿Por qué necesita una infraestructura informática bien organizada?**  
 Porque sus departamentos necesitan trabajar de forma coordinada, acceder a información y mantener el servicio mientras la empresa sigue creciendo.
 
