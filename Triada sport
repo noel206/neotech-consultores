@@ -1,0 +1,51 @@
+# Actividad 3 - Registro de equipos informáticos
+
+**Empresa:** TRIADA SPORT  
+**Archivo principal:** `registro-equipos.ps1`
+
+## ¿Qué hace el programa?
+
+El script muestra un mensaje de bienvenida y solicita cuatro datos del ordenador: nombre del equipo, empleado responsable, departamento y memoria RAM instalada en GB. Después comprueba los datos y presenta una ficha final por pantalla.
+
+## Cómo ejecutarlo
+
+1. Abre Windows PowerShell.
+2. Entra en la carpeta donde hayas guardado `registro-equipos.ps1`.
+3. Ejecuta:
+
+```powershell
+.\registro-equipos.ps1
+```
+
+## Variables utilizadas
+
+- `$nombreEquipo`: guarda el nombre del ordenador.
+- `$empleadoResponsable`: guarda el nombre del empleado responsable.
+- `$departamento`: guarda Administración, Comercial o Logística.
+- `$memoriaRAM`: guarda la cantidad de memoria RAM como número.
+- `$estadoMemoria`: guarda el mensaje correspondiente al estado de la RAM.
+- `$textoRAM`, `$memoria` y `$esNumeroValido`: se utilizan para leer y validar la cantidad de RAM.
+
+## Condiciones implementadas
+
+- El nombre del equipo y el nombre del empleado no pueden estar vacíos. Si se dejan en blanco, el programa vuelve a solicitar el dato.
+- El departamento debe ser uno de los tres permitidos: Administración, Comercial o Logística. Se puede seleccionar mediante las opciones 1, 2 o 3.
+- La memoria RAM debe ser un número válido y mayor que cero. Si el dato no es válido, se vuelve a solicitar.
+- Si la RAM es inferior a 8 GB, se indica que el equipo tiene poca memoria.
+- Si la RAM está entre 8 y 16 GB, ambos incluidos, se indica que es adecuada.
+- Si la RAM supera los 16 GB, se indica que es una cantidad elevada.
+
+## Manejo de errores
+
+Las lecturas de datos se realizan dentro de bloques `try/catch` para controlar posibles errores durante la introducción. Además, el programa tiene un `try/catch` general para mostrar un mensaje si ocurre un error inesperado. Los datos incorrectos también se controlan mediante comprobaciones y se vuelven a pedir, sin detener el programa.
+
+## Ejemplo de resultado
+
+```text
+REGISTRO DE EQUIPO - TRIADA SPORT
+Nombre del equipo: TS-ADM-01
+Empleado responsable: Laura García
+Departamento: Administración
+Memoria RAM: 16 GB
+Estado de memoria: Memoria RAM adecuada.
+```
